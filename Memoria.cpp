@@ -22,6 +22,8 @@ std::uint32_t Memoria::read(std::size_t endereço_palavra) const {
 void Memoria::write(std::size_t endereço_palavra, std::int32_t valor) {
     size_t endereço_byte = endereço_palavra * 3;
 
+    // adicionando código aqui
+
     // cada linha desloca os 8 bits corretos, e faz uma AND com 0xFF para apagar o resto
     m_bytes[endereço_byte]     = (valor >> 16) & 0xFF;
     m_bytes[endereço_byte + 1] = (valor >> 8)  & 0xFF;
